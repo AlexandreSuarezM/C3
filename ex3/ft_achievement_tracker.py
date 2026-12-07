@@ -6,7 +6,7 @@
 #    By: asuarez <asuarez@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/05 18:21:48 by asuarez           #+#    #+#              #
-#    Updated: 2026/12/07 16:03:35 by asuarez          ###   ########.fr        #
+#    Updated: 2026/12/07 16:04:24 by asuarez          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -44,7 +44,8 @@ multiple ways
 
 run pytho3 on terminal   improt watever is needed and just help()
 about the calass and _ <--
-
+the simpler the better
+know one fucntion that random genes and do most of it 
 
 '''
 
