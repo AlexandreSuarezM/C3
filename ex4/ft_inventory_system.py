@@ -6,7 +6,7 @@
 #    By: asuarez <asuarez@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/07 16:04:51 by asuarez           #+#    #+#              #
-#    Updated: 2026/12/07 17:46:54 by asuarez          ###   ########.fr        #
+#    Updated: 2026/12/08 18:02:43 by asuarez          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -30,27 +30,32 @@
 
 import sys
 
-# sword:1 potion:5 shield:2 armor:3 helmet:1 sword:2 hello key:value
 print("=== Inventory System Analysis ===")
 Dict = {}
 
-
+class ParseFail(Exception):
+	pass
 
 def get_args(arg: str)->list:
-	Key_value = []
-	while arg[i] != ':':
-		Key_value[0] += arg[i]
+	Key_Value = []
+	Key = ""
+	Value = ""
+	i = 0
+	try:
+		while arg[i] != ':':
+			Key += arg[i]
+			i += 1
 		i += 1
-	i += 1
-	while True
+		Key_Value.append(Key)
+	except ParseFail("Fail on the value no Dict"):
+	while True:
 		try:
-			Key_value[1] += arg[i]
-		except
+			Value[1] += arg[i]
+			i += 1
+		except("Fail on value no Dict"):
+			Key_Value.append(Value)
 			return Key_value
-
-
-
-
+	
 def isnum(num: str)->int:
 	try:
 		int(num)
@@ -58,8 +63,8 @@ def isnum(num: str)->int:
 		print("Invalid number of items")
 
 def ft_inventory_system(inventory: str)->None:
-Dict = {}
-for args in sys.argv[2:]:
+	Dict = {}
+	for args in sys.argv[1:]:
 	entry = get_args(args)
 	try:
 		if entry[0] is in Dict.keys:
@@ -68,8 +73,9 @@ for args in sys.argv[2:]:
 			Dict[entry[0]] = int(entry[1])
 	except ValueError:
 		print("Invalid number")
+		
 print("got inbentory: ", Dict)
-invetory_list = list(Dict_Key)
+invetory_list = list(Dict.Keys())
 print("item lsit", invetory_list)
 val = 0
 for i in Dict.value:
@@ -81,9 +87,6 @@ for i in Dict.key
 print(f"Total items of the  {len(list)} possible  : {value}")
 
 
-class ParseFail(Error):
-	def __init__(self):
-		super().__init__(self)
-		if get args  fails on teh vlaue: key 
+if __name__ ==  "__main__":
 
-
+	
