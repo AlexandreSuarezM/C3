@@ -6,7 +6,7 @@
 #    By: asuarez <asuarez@student.42.fr>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/08 17:50:33 by asuarez           #+#    #+#              #
-#    Updated: 2026/12/08 18:00:55 by asuarez          ###   ########.fr        #
+#    Updated: 2026/12/08 18:04:22 by asuarez          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -47,3 +47,7 @@ average = sum(scores.values()) / len(scores)
 print("Score average is", round(average, 2))
 high_scores = {name: score for name, score in scores.items() if score > average}
 print("High scores:", high_scores)
+
+
+
+
